@@ -18,4 +18,4 @@ Khao Yai – Located on a few kilometers of drive from the center of Bangkok, Kh
 
 With the exception of these five escapes in Thailand, you can also choose for adventure sports and travel around the gripping beauty of the underwater. It doesn’t matter where you wish to go or what you want to see, Thailand will not let you down. It is a remarkable site for couples to take pleasure in their honeymoon in the midst of abundant greenery and clean beaches.
 
-So, what you want more? Now you should book tickets to <a href="http://www.arvholidays.in/thailand-tour-packages.html"/>BestThailand tour Packages</a and enjoy the best vacation of your life. The destination will definitely make you stunned, turning you to fall in love with your beautiful spouse.
+So, what you want more? Now you should book tickets to [# Best Thailand Tour Packages](http://www.arvholidays.in/thailand-tour-packages.htm) and enjoy the best vacation of your life. The destination will definitely make you stunned, turning you to fall in love with your beautiful spouse.
